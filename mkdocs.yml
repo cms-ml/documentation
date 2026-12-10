@@ -159,10 +159,19 @@ nav:
     - Software environments:
       - LCG environments: software_envs/lcg_environments.md
       - Using containers: software_envs/containers.md
-    - Optimization:
-      - Model optimization: optimization/model_optimization.md
-      - Feature importance: optimization/importance.md
-      - Data augmentation: optimization/data_augmentation.md
+    - Model architectures:
+        - Bayesian Neural Network: model_architectures/BayesianNN.md
+        - Autoencoders: model_architectures/autoencoders.md
+    - Before training:
+        - Data augmentation: before_training/data_augmentation.md
+    - During training:
+        - Decorrelation: during_training/Decorrelation.md
+        - Model optimization: during_training/model_optimization.md
+        - Training as a Service:
+          - MLaaS4HEP: during_training/MLaaS4HEP.md
+        - Quantization-Aware Training: during_training/HGQ.md
+    - After training:
+        - Feature importance: after_training/importance.md
     - General Advice:
       - Introduction: general_advice/intro.md
       - Before training:
@@ -198,13 +207,6 @@ nav:
       - Performance: inference/performance.md
       - Successful integrations:
         - ParticleNet: inference/particlenet.md
-    - Training:
-      - Bayesian Neural Network: training/BayesianNN.md
-      - Decorrelation: training/Decorrelation.md
-      - Training as a Service:
-        - MLaaS4HEP: training/MLaaS4HEP.md
-      - Autoencoders: training/autoencoders.md
-      - HGQ: training/HGQ.md
 #    - Benchmarking:
   - Skills Marketplace:
     - Overview: marketplace/index.md

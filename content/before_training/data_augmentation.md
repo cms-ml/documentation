@@ -14,7 +14,7 @@ The second type of method is done on the dataset level. These types of technique
 Dataset augmentation may lead to more successful algorithm outcomes. For example, introducing noise into data to form additional data points improves the learning ability of several models which otherwise performed relatively poorly, as shown by [Freer & Yang, 2020][0a]. This finding implies that this form of DA creates variations that the model may see in the real world. If done [right](#tips-and-tricks), preprocessing the data with DA will result in superior training outcomes. This improvement in performance is due to the fact that DA methods act as a regularizer, reducing overfitting during training. In addition to simulating real-world variations, DA methods can also even out categorical data with [imbalanced classes](#class-imbalance).
 
 
-| ![Data Augmentation](../images/optimization/data_augmentation.png "Data augmentation") |
+| ![Data Augmentation](../images/before_training/data_augmentation/data_augmentation.png "Data augmentation") |
 |:--:|
 | Fig. 1: *Generic pipeline of a heuristic DA (figure taken from [Li, 2020][0b])* |
 
@@ -87,7 +87,7 @@ Step-2: NN
 ```
 
 
-| ![LBN](../images/optimization/LBN_architecture.png "Lorentz Boost Network architecture") |
+| ![LBN](../images/before_training/data_augmentation/LBN_architecture.png "Lorentz Boost Network architecture") |
 |:--:|
 | Fig. 2: *The Lorentz Boost Network architecture (figure taken from [Erdmann et al., 2018][1x])* |
 
@@ -335,7 +335,7 @@ Additionally it allows the investigation of the linear versus nonlinear nature o
 Planing was one of the first methods for mass decorrelation that was explored in ML studies of jet physics. The planing procedure introduces reweighting of the data to smooth away the features in a given variable as shown in (1), which in practice corresponds to binning the variable and inverting it. However, doing this produces still some finite bin effects. This weighing results in having uniform distributions in signal and background such that the jet mass no longer provides discrimination. New networks trained on the modified data. 
 
 
-| ![Planing weights](../images/optimization/planing.png "Planing weights") |
+| ![Planing weights](../images/before_training/data_augmentation/planing.png "Planing weights") |
 |:--:|
 | *Planing weights (Eq. 1)* |
 
