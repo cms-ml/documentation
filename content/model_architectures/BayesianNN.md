@@ -8,17 +8,17 @@ Using a Bayesian approach for the neural network training allows the analyzer to
 
 ### Difference between usual NN and BNN
 
-![Placeholder](../images/training/BayesianNN/diff.png)
+![Placeholder](../images/model_architectures/BayesianNN/diff.png)
 
 
 ### Training of NN and BNN
 
 === "NN"
-    ![Placeholder](../images/training/BayesianNN/trainingNN.png)
+    ![Placeholder](../images/model_architectures/BayesianNN/trainingNN.png)
     The parameters  ![formula](https://render.githubusercontent.com/render/math?math=\theta ) are optimized in order to minimaze the loss function.
 
 === "BNN"
-    ![Placeholder](../images/training/BayesianNN/bayesNN.png)
+    ![Placeholder](../images/model_architectures/BayesianNN/bayesNN.png)
     The process is to learn the probability distributions for weights and biases that maximize the likelihood of getting a high probability for the correct data/label ![formula](https://render.githubusercontent.com/render/math?math=D(x,y) ) pairs. The parameters of the weight distributions -- mean and standard deviation -- are the results of the loss function optimization.
 
 #### Training Procedure
@@ -30,10 +30,10 @@ Using a Bayesian approach for the neural network training allows the analyzer to
 ### Prediction of NN and BNN
 
 === "NN"
-    ![Placeholder](../images/training/BayesianNN/PredictionNN.png)
+    ![Placeholder](../images/model_architectures/BayesianNN/PredictionNN.png)
 
 === "BNN"
-    ![Placeholder](../images/training/BayesianNN/PredictionBNN.png)
+    ![Placeholder](../images/model_architectures/BayesianNN/PredictionBNN.png)
 
 ### Uncertainty
 
@@ -180,7 +180,7 @@ y=ax+b+e, where a,b are learnable parameters and e is observation noise.
 
 The output of the model:
 
-![Placeholder](../images/training/BayesianNN/lr.png)
+![Placeholder](../images/model_architectures/BayesianNN/lr.png)
 
 
 ## Variational Autoencoder
