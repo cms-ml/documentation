@@ -70,7 +70,7 @@ Plugins that teach AI coding agents such as Claude Code how CMS analysis is done
 </div>
 
 <div class="cms-banner" markdown>
-<p markdown>:material-email-edit-outline: We recently launched **v3 of the ML Knowledge Newsletter**, located [here](newsletter/newsletters.md), and we're also looking for new writers and contributors. If you would like to be featured in this newsletter or would like to nominate someone to be featured, please let us know!</p>
+<p markdown>:material-email-edit-outline: We recently launched **v4 of the ML Knowledge Newsletter**, located [here](newsletter/newsletters.md), and we're also looking for new writers and contributors. If you would like to be featured in this newsletter or would like to nominate someone to be featured, please let us know!</p>
 </div>
 
 <div class="cms-about" markdown>
