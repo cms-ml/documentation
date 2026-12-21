@@ -222,7 +222,7 @@ Dropout prevents the network from becoming overly dependent on certain neurons o
 
     Using the minimum loss value as a metric, the model with L1 regularization achieved the best performance, followed by the model with L2 regularization. These results show that regularization can even slightly improve model performance in some cases. On the other hand, the models with dropout had the worst results. This shows the importance of evaluating the impact of different regularization methods on model performance. It seems that dropout, which can be more effective for more complex models, is penalizing the model performance too much in this example.
 
-    In order to obtain information about which features contributed most to the discriminant performance, the [Permutation Importance method](../../optimization/importance.md) was used.
+    In order to obtain information about which features contributed most to the discriminant performance, the [Permutation Importance method](../../after_training/importance.md) was used.
 
     <figure markdown>
     <img src="../../images/during_training/feature_importance_0.png" width="90%">

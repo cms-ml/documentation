@@ -13,10 +13,10 @@ hide:
 <span class="cms-card__desc">General advice and common pitfalls for CMS analyzers, before, during and after training</span>
 </a>
 
-<a class="cms-card" href="optimization/model_optimization.html">
+<a class="cms-card" href="during_training/model_optimization.html">
 <span class="cms-card__icon">:material-tune-variant:</span>
 <span class="cms-card__title">Optimization</span>
-<span class="cms-card__desc">How to optimize a NN: model optimization, feature importance and data augmentation</span>
+<span class="cms-card__desc">How to optimize a NN: Grid Search, Random Search, and Bayesian Optimization</span>
 </a>
 
 <a class="cms-card" href="inference/tensorflow2.html">
