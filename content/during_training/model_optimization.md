@@ -199,7 +199,7 @@ TPEs have been used in CMS already around 2017 in a VHbb analysis (see [reposito
 
 
 - **Implementations in R** are readily available [as the R-studio `tuning` package](https://tensorflow.rstudio.com/tools/tfruns/tuning/);
-- **Scikit-learn** provides a [handy implementation of Gaussian processes](\https://scikit-learn.org/stable/modules/gaussian_process.html);
+- **Scikit-learn** provides a [handy implementation of Gaussian processes](https://scikit-learn.org/stable/modules/gaussian_process.html);
 - **scipy*  provides a handy implementation of the optimization routines;
 - `hyperopt` provides a handy implementation of distributed [hyperparameter optimization routines](https://github.com/hyperopt/hyperopt);
     - GPs not coded by default, hence must rely on scikit-learn;

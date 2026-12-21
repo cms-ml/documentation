@@ -15,8 +15,8 @@ machines.
 
 
 The configuration of the software environment for lxplus-gpu and HTcondor is described in the [Software
-Environments](../../../software_envs/lcg_environments.md) page. Moreover the page [Using
-container](../../../software_envs/containers.md) explains step by step how to build a docker image to be run on HTCondor
+Environments](../../../resources/software_envs/lcg_environments.md) page. Moreover the page [Using
+container](../../../resources/software_envs/containers.md) explains step by step how to build a docker image to be run on HTCondor
 jobs. 
 
 #### More available resources
